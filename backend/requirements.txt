@@ -1,0 +1,9 @@
+SQLAlchemy~=2.0.44
+pydantic~=2.12.3
+fastapi~=0.119.0
+passlib~=1.7.4
+python-jose~=3.5.0
+alembic~=1.17.0
+uvicorn[standard]
+psycopg2-binary
+python-dotenv
